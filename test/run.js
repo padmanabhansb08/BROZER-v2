@@ -68820,7 +68820,7 @@ test('extended provider catalog is complete, mirrored, safe, and excluded-provid
     302ai abacus aihubmix alibaba-coding-plan alibaba-coding-plan-cn
     azure-cognitive-services bailing baseten berget cerebras chutes clarifai
     cloudferro-sherlock cohere cortecs deepinfra digitalocean dinference drun
-    evroc fastrouter friendli google-vertex google-vertex-anthropic helicone
+    evroc fastrouter freemodel friendli google-vertex google-vertex-anthropic helicone
     iflowcn inception inference io-net jiekou kilo kimi-for-coding
     kuae-cloud-coding-plan llama lucidquery meganova minimax-cn-coding-plan
     minimax-coding-plan moark modelscope morph nano-gpt nebius nova novita-ai
@@ -68832,7 +68832,7 @@ test('extended provider catalog is complete, mirrored, safe, and excluded-provid
   `.trim().split(/\s+/);
   const excluded = ['github-models', 'github-copilot', 'gitlab', 'sap-ai-core'];
 
-  assert.equal(expectedIds.length, 78);
+  assert.equal(expectedIds.length, 79);
   assert.deepEqual(ProviderCatalogCh.ADDITIONAL_PROVIDER_IDS, expectedIds);
   assert.deepEqual(ProviderCatalogFx.ADDITIONAL_PROVIDER_IDS, expectedIds);
   assert.deepEqual(
@@ -68846,7 +68846,7 @@ test('extended provider catalog is complete, mirrored, safe, and excluded-provid
     ['firefox', ProviderManagerFx, 'src/firefox'],
   ]) {
     const defaults = new PM()._defaultConfigs();
-    const expectedDefaultCount = label === 'chrome' ? 109 : 108;
+    const expectedDefaultCount = label === 'chrome' ? 110 : 109;
     assert.equal(
       Object.keys(defaults).length,
       expectedDefaultCount,

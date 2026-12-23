@@ -80,7 +80,7 @@ exacte des identifiants est :
 `alibaba-coding-plan-cn`, `azure-cognitive-services`, `bailing`, `baseten`,
 `berget`, `cerebras`, `chutes`, `clarifai`, `cloudferro-sherlock`, `cohere`,
 `cortecs`, `deepinfra`, `digitalocean`, `dinference`, `drun`, `evroc`,
-`fastrouter`, `friendli`, `google-vertex`, `google-vertex-anthropic`,
+`fastrouter`, `freemodel`, `friendli`, `google-vertex`, `google-vertex-anthropic`,
 `helicone`, `iflowcn`, `inception`, `inference`, `io-net`, `jiekou`, `kilo`,
 `kimi-for-coding`, `kuae-cloud-coding-plan`, `llama`, `lucidquery`,
 `meganova`, `minimax-cn-coding-plan`, `minimax-coding-plan`, `moark`,
